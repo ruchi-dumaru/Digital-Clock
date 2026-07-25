@@ -21,5 +21,9 @@ JAVASCRIPT
 # Branching 
 - git checkout 'OldBranchName'
 
+//this line of code is changed remotely
+
+//this line of code is changed remotely
+
 # Merging the conflict
 - we have to resolve the conflict  by merging code 
