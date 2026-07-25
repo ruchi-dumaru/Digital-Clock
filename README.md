@@ -16,3 +16,7 @@ JAVASCRIPT
 - git branch
 - git status
 - git checkout -b 'NewBranchName'
+
+
+# Branching 
+- git checkout 'OldBranchName'
