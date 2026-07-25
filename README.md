@@ -12,3 +12,7 @@ JAVASCRIPT
 - git commit -m <message>
 - git push origin main
 
+#Branching 
+- git branch
+- git status
+- git checkout -b 'NewBranchName'
