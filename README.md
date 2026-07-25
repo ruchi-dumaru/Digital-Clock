@@ -28,3 +28,6 @@ JAVASCRIPT
 
 # Merging the conflict
 - we have to resolve the conflict  by merging code 
+
+//the end of chapter
+//use pull before start ing chapter
