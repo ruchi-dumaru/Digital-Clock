@@ -20,3 +20,6 @@ JAVASCRIPT
 
 # Branching 
 - git checkout 'OldBranchName'
+
+# Merging the conflict
+- we have to resolve the conflict  by merging code 
