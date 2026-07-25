@@ -23,7 +23,8 @@ JAVASCRIPT
 
 //this line of code is changed remotely
 
-//this line of code is changed remotely
+# This is merging solution for the pull code
+ - use pull,branching,status
 
 # Merging the conflict
 - we have to resolve the conflict  by merging code 
