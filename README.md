@@ -27,4 +27,6 @@ JAVASCRIPT
  - use pull,branching,status
 
 # Merging the conflict
-- we have to resolve the conflict  by merging code 
+- we have to resolve the conflict  by merging code
+
+- // use of git , github,gitlab
